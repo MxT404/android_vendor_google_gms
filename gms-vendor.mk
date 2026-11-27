@@ -112,7 +112,6 @@ PRODUCT_PACKAGES += \
     Photos \
     SpeechServicesByGoogle \
     TrichromeLibrary64 \
-    WebViewGoogle64 \
     YouTube \
     talkback \
     AndroidAutoStub \
@@ -136,3 +135,7 @@ PRODUCT_PACKAGES += \
     GoogleServicesFramework \
     SetupWizard \
     com.google.android.dialer.support
+
+ifneq ($(TARGET_USES_AOSP_WEBVIEW),true)
+PRODUCT_PACKAGES += WebViewGoogle64
+endif
